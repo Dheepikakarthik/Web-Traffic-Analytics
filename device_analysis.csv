@@ -1,0 +1,4 @@
+device,Total_Sessions,Unique_Users,Avg_Engagement_Time,Engaged_Sessions,Purchases,Revenue,Engagement_Rate (%),Purchase_Rate (%)
+desktop,3810,1989,117.76,2920,291,260938,76.64,7.64
+mobile,8046,4114,96.12,6182,339,287299,76.83,4.21
+tablet,624,336,99.33,485,21,14395,77.72,3.37
